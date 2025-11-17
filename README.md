@@ -2,3 +2,4 @@
 
 
 shrinidhi
+npm i expo@latest -g
