@@ -10,7 +10,7 @@ export default function Profile() {
     <View style={styles.container}>
       <View style={styles.header}>
         <Image
-          source={{ uri: "https://i.pravatar.cc/150" }}
+          source={{ uri:"https://thumbs.dreamstime.com/b/sunrise-over-beach-cancun-beautiful-mexico-40065727.jpg" }}
           style={styles.profileImage}
         />
         <Text style={styles.name}>{name}</Text>

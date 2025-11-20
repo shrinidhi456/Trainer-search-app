@@ -49,6 +49,14 @@ export default function RootLayout() {
         }}
       />
       <Tabs.Screen
+        name="profile"
+        options={{
+          title: 'profile',
+          tabBarIcon: ({ color }) => <FontAwesome size={28} name="user" color={color} />,
+        }}
+      />
+     
+      <Tabs.Screen
         name="projects"
         options={{
           title: 'Projects',
